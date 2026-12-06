@@ -1,0 +1,2 @@
+media/Output/Phd_Proposal.html filter=lfs diff=lfs merge=lfs -text
+media/Output/Phd_Proposal_2K.html filter=lfs diff=lfs merge=lfs -text
